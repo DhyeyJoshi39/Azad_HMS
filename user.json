@@ -1,37 +1,16 @@
 [
   {
-    "username": "aarav_patel",
-    "email": "aarav.patel@example.com",
-    "role": "admin",
-    "password": "Aarav@1234",
-    "number": 9000000001
+    "username": "Dhyeyjoshi39",
+    "email": "dhyeyjoshi39@gmail.com",
+    "role": "superadmin",
+    "pass": "$2b$10$u/ChU2HDEvuPt1KCdvkRP.Ll2Ns22qKwA6jKA3Ok97DmSs6rVTrOS",
+    "number": "8000546254"
   },
   {
-    "username": "priya_shah",
-    "email": "priya.shah@example.com",
-    "role": "editor",
-    "password": "Priya@5678",
-    "number": 9000000002
-  },
-  {
-    "username": "rohan_mehta",
-    "email": "rohan.mehta@example.com",
-    "role": "user",
-    "password": "Rohan@9012",
-    "number": 9000000003
-  },
-  {
-    "username": "neha_desai",
-    "email": "neha.desai@example.com",
-    "role": "moderator",
-    "password": "Neha@3456",
-    "number": 9000000004
-  },
-  {
-    "username": "karan_joshi",
-    "email": "karan.joshi@example.com",
-    "role": "user",
-    "password": "Karan@7890",
-    "number": 9000000005
+    "username": "dhruv",
+    "email": "dhruv_example@gmail.com",
+    "role": "hostel",
+    "pass": "$2b$10$b2ry0VVX.T17gTpSa/0JN.KLn6gLyxiEEZ9m4/BL/CIVesVSyQqLS",
+    "number": "6666666666"
   }
 ]

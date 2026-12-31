@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superadmin Dashboard</title>
+</head>
+<body>
+    <h2>Superadmin Dashboard</h2>
+    <% if (message) { %><p><%= message %></p><% } %>
+    <form action="/superadmin/users" method="POST">
+        <input type="text" name="username" placeholder="Name (or hostel name)" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="tel" name="number" placeholder="Number (not for hostel)">
+        <input type="password" name="password" placeholder="Password" required>
+        <select name="role" required>
+            <option value="superadmin">Superadmin</option>
+            <option value="rector">Rector</option>
+            <option value="hostel">Hostel</option>
+        </select>
+        <input type="text" name="rector" placeholder="Rector name (only for hostel)">
+        <button type="submit">Create user</button>
+    </form>
+    <form action="/logout" method="POST"><button type="submit">Logout</button></form>
+</body>
+</html>
