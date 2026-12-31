@@ -1,0 +1,37 @@
+[
+  {
+    "username": "aarav_patel",
+    "email": "aarav.patel@example.com",
+    "role": "admin",
+    "password": "Aarav@1234",
+    "number": 9000000001
+  },
+  {
+    "username": "priya_shah",
+    "email": "priya.shah@example.com",
+    "role": "editor",
+    "password": "Priya@5678",
+    "number": 9000000002
+  },
+  {
+    "username": "rohan_mehta",
+    "email": "rohan.mehta@example.com",
+    "role": "user",
+    "password": "Rohan@9012",
+    "number": 9000000003
+  },
+  {
+    "username": "neha_desai",
+    "email": "neha.desai@example.com",
+    "role": "moderator",
+    "password": "Neha@3456",
+    "number": 9000000004
+  },
+  {
+    "username": "karan_joshi",
+    "email": "karan.joshi@example.com",
+    "role": "user",
+    "password": "Karan@7890",
+    "number": 9000000005
+  }
+]
