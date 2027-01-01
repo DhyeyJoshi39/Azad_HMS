@@ -80,6 +80,9 @@ const crypto = require('crypto')
 const jwt = require('jsonwebtoken')
 const bcrypt = require('bcryptjs')
 
+const User = require('../models/userschema')
+
+
 const FILE = path.join(__dirname, '..', 'user.json')
 // random secret: everyone is logged out when the server restarts
 const chabi = process.env.JWT_SECRET || crypto.randomBytes(32).toString('hex')
@@ -97,10 +100,17 @@ async function addUser({ username, email, role, password, number }) {
     }
     if (!ROLES.includes(role)) return 'Invalid role'
     const mail = email.trim().toLowerCase()
-    const hashed = await bcrypt.hash(password, 10)
     const users = readUsers()
     if (users.some(u => u.email === mail)) return 'A user with this email already exists'
-    users.push({ username: username.trim(), email: mail, role, pass: hashed, number: number.trim() })
+    const hashed = await bcrypt.hash(password, 10)
+    const newUser = {
+        username: username.trim(),
+        email: mail,
+        role,
+        pass: hashed,
+        number: number.trim() }
+    await new User(newUser).save()
+    users.push(newUser)
     fs.writeFileSync(FILE, JSON.stringify(users, null, 2))
     return null
 }
@@ -131,7 +141,9 @@ async function postLogin(req, res) {
     let user
     if (role === 'hostel') {
         const h = readHostels().find(h => h.hostel_email === mail)
-        if (h) user = { email: h.hostel_email, pass: h.hostel_password, role }
+        user = h
+            ? { email: h.hostel_email, pass: h.hostel_password, role }
+            : readUsers().find(u => u.email === mail && u.role === role)
     } else {
         user = readUsers().find(u => u.email === mail && u.role === role)
     }

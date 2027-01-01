@@ -12,5 +12,19 @@
     "role": "hostel",
     "pass": "$2b$10$b2ry0VVX.T17gTpSa/0JN.KLn6gLyxiEEZ9m4/BL/CIVesVSyQqLS",
     "number": "6666666666"
+  },
+  {
+    "username": "bhrugu",
+    "email": "bhrugu@gmail.com",
+    "role": "superadmin",
+    "pass": "$2b$10$irlwL0jFhXQBvnW8QBKy1e1lAnYktXt9TE6fqDZ15bre18YU5u5CG",
+    "number": "7777777777"
+  },
+  {
+    "username": "keyur",
+    "email": "keyur@gmail.com",
+    "role": "superadmin",
+    "pass": "$2b$10$qm3a7f0qafQ0euDDq0ICqOI6kvtu0FQEyoT/9Qmd7/MG5hZjge9wy",
+    "number": "8888888888"
   }
 ]

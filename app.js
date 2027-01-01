@@ -120,6 +120,7 @@
 const express = require('express')
 const cookieParser = require('cookie-parser')
 const check_karse = require('./controlers/postlogin.js')
+const { default: mongoose } = require('mongoose')
 
 const server = express()
 const port = 5000
@@ -149,4 +150,10 @@ server.post('/logout', (req, res) => {
     res.redirect('/login')
 })
 
+
+mongoose.connect("mongodb://localhost:27017/aazad_hms_DB").then((err,data)=>{
+    console.log("db is conneceted to server successfully")
+})
+
 server.listen(port, () => console.log('server is running on http://localhost:' + port))
+

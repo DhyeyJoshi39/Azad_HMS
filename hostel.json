@@ -5,5 +5,12 @@
     "hostel_email": "dhruv_example@gmail.com",
     "hostel_password": "$2b$10$QBm8C.6qxwbc3I1y0QXiRumYOfsdxv0ZI5JXGnMmtYO/CXfyxle4m",
     "rector": "mr.shah"
+  },
+  {
+    "hostel_id": "f47a0680-71d5-44ee-85a9-45107a7e2dcc",
+    "hostel_name": "analyst",
+    "hostel_email": "dhruv@gmail.com",
+    "hostel_password": "$2b$10$LgdqOkGg7aFsA.yYIoY.mOa7tywbrz/XzEaPxnGCrWm2NCG3A.jBG",
+    "rector": "mr.shahh"
   }
 ]
