@@ -3,10 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hostel page (coming soon)</title>
+    <title>Hostel Dashboard</title>
 </head>
 <body>
-    <h2>Hostel page (coming soon)</h2>
+    <h2>Hostel Dashboard</h2>
+    <% if (message) { %><p><%= message %></p><% } %>
+    <h3>Appoint Rector</h3>
+    <form action="/hostel/users" method="POST">
+        <input type="text" name="username" placeholder="Rector name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="tel" name="number" placeholder="Number" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Appoint Rector</button>
+    </form>
     <form action="/logout" method="POST"><button type="submit">Logout</button></form>
 </body>
 </html>

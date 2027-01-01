@@ -26,5 +26,12 @@
     "role": "superadmin",
     "pass": "$2b$10$qm3a7f0qafQ0euDDq0ICqOI6kvtu0FQEyoT/9Qmd7/MG5hZjge9wy",
     "number": "8888888888"
+  },
+  {
+    "username": "arsh",
+    "email": "arsh@gmail.com",
+    "role": "superadmin",
+    "pass": "$2b$10$1wJ8Kobd/xPK2pBjXOe8C.fa/VR2EgmxraBYzuHEYVV3ypf7F6McC",
+    "number": "9999999999"
   }
 ]

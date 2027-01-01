@@ -15,6 +15,9 @@ let userschema=new mongoose.Schema({
     },
     number :{
         type:Number
+    },
+    appointedBy : {
+        type:String
     }
 })
 
@@ -22,5 +25,3 @@ let userschema=new mongoose.Schema({
 const User=mongoose.model('User',userschema);
 
 module.exports = User;
-
-
