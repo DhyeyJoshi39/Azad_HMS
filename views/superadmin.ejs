@@ -15,6 +15,43 @@
         <input type="password" name="password" placeholder="Password" required>
         <button type="submit">Appoint Hostel</button>
     </form>
+    <h3>Appoint Rector to a Hostel</h3>
+    <form action="/superadmin/rectors" method="POST">
+        <select name="hostelId" required>
+            <option value="">Select a hostel</option>
+            <% hostels.forEach(hostel => { %>
+                <option value="<%= hostel.hostel_id %>"><%= hostel.hostel_name %> (<%= hostel.hostel_email %>)</option>
+            <% }) %>
+        </select>
+        <input type="text" name="username" placeholder="Rector name" required>
+        <input type="email" name="email" placeholder="Rector email" required>
+        <input type="tel" name="number" placeholder="Number" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Appoint Rector</button>
+    </form>
+    <h3>Hostels</h3>
+    <% if (hostels.length) { %>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Rector</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% hostels.forEach(hostel => { %>
+                    <tr>
+                        <td><%= hostel.hostel_name %></td>
+                        <td><%= hostel.hostel_email %></td>
+                        <td><%= hostel.rector || 'Not assigned' %></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+    <% } else { %>
+        <p>No hostels have been added yet.</p>
+    <% } %>
     <form action="/logout" method="POST"><button type="submit">Logout</button></form>
 </body>
 </html>

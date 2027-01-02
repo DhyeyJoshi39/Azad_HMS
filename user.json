@@ -1,37 +1,17 @@
 [
   {
-    "username": "Dhyeyjoshi39",
-    "email": "dhyeyjoshi39@gmail.com",
+    "username": "dhyey",
+    "email": "dhyey@gmail.com",
     "role": "superadmin",
-    "pass": "$2b$10$u/ChU2HDEvuPt1KCdvkRP.Ll2Ns22qKwA6jKA3Ok97DmSs6rVTrOS",
-    "number": "8000546254"
+    "pass": "$2b$10$k0T63a2gyuBz.GwIM4JySO/d3ep.irRLFdi.aclS8FszdQFLqMW.2",
+    "number": "1111111111"
   },
   {
-    "username": "dhruv",
-    "email": "dhruv_example@gmail.com",
-    "role": "hostel",
-    "pass": "$2b$10$b2ry0VVX.T17gTpSa/0JN.KLn6gLyxiEEZ9m4/BL/CIVesVSyQqLS",
-    "number": "6666666666"
-  },
-  {
-    "username": "bhrugu",
-    "email": "bhrugu@gmail.com",
-    "role": "superadmin",
-    "pass": "$2b$10$irlwL0jFhXQBvnW8QBKy1e1lAnYktXt9TE6fqDZ15bre18YU5u5CG",
-    "number": "7777777777"
-  },
-  {
-    "username": "keyur",
-    "email": "keyur@gmail.com",
-    "role": "superadmin",
-    "pass": "$2b$10$qm3a7f0qafQ0euDDq0ICqOI6kvtu0FQEyoT/9Qmd7/MG5hZjge9wy",
-    "number": "8888888888"
-  },
-  {
-    "username": "arsh",
-    "email": "arsh@gmail.com",
-    "role": "superadmin",
-    "pass": "$2b$10$1wJ8Kobd/xPK2pBjXOe8C.fa/VR2EgmxraBYzuHEYVV3ypf7F6McC",
-    "number": "9999999999"
+    "username": "raghu",
+    "email": "raghu@gmail.com",
+    "role": "rector",
+    "pass": "$2b$10$xq1Eio3r9hy/MuPi23syNueN8nprjahGZ2ImsSvCwgCrT5AbecFj6",
+    "number": "1111111111",
+    "appointedBy": "hostel@gmail.com"
   }
 ]
